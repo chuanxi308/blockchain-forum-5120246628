@@ -1,0 +1,37 @@
+{
+  "name": "chain-forum-poc",
+  "version": "1.0.0",
+  "private": true,
+  "description": "轻量级去中心化论坛系统（Demo / PoC）：帖子与评论全文上链，无管理员、无内容后端。",
+  "scripts": {
+    "compile": "hardhat compile",
+    "node": "hardhat node",
+    "deploy": "hardhat run scripts/deploy.js --network localhost",
+    "seed": "hardhat run scripts/seed.js --network localhost",
+    "test": "hardhat test",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc -p frontend/tsconfig.json --noEmit",
+    "verify": "node scripts/verify.mjs"
+  },
+  "dependencies": {
+    "ethers": "6.17.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "3.1.4",
+    "@types/node": "24.19.5",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "5.2.0",
+    "hardhat": "2.30.0",
+    "typescript": "5.9.3",
+    "vite": "7.3.8"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
+

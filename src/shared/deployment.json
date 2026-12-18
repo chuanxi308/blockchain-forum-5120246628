@@ -1,0 +1,10 @@
+{
+  "network": "localhost",
+  "chainId": 31337,
+  "contractAddress": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+  "deploymentBlock": 1,
+  "deploymentTxHash": "0xa5d06c7d1af1c80821890a91c2643c9af47034145c5ecb78d5b23187c8d8bf24",
+  "deployedAt": "2026-12-18T08:31:50.258Z",
+  "deployer": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+  "rpcUrl": "http://127.0.0.1:8545"
+}
